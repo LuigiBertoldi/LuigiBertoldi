@@ -1,16 +1,24 @@
-## Hi there 👋
+# Oi, eu sou o Luigi
 
-<!--
-**LuigiBertoldi/LuigiBertoldi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cuido de infraestrutura, acessos e segurança de TI em Blumenau (SC). Hoje sou analista na Paytrack, uma empresa de software. Antes, respondi sozinho pela TI de uma indústria.
 
-Here are some ideas to get you started:
+**[Veja meu portfólio](https://luigibertoldi.github.io)**, com quatro casos reais explicados do problema ao resultado.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+
+- **Acessos:** Entra ID, Active Directory, Google Workspace, MFA e login único
+- **Computadores:** Intune, Windows, macOS e Ubuntu
+- **Automação:** Python, PowerShell, Shell e APIs REST
+- **Segurança:** análise de risco de software e LGPD
+- **Monitoramento:** painel de rede próprio em Python e Flask
+
+## Código aberto
+
+- **[Portfólio](https://github.com/LuigiBertoldi/luigibertoldi.github.io):** rack 3D interativo feito com Three.js
+- **[Portal de chamados](https://github.com/LuigiBertoldi/site-tickets):** busca, filtros e testes, com dados inventados
+
+O código que faço no trabalho pertence às empresas e fica privado.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/luigibertoldi) · luigigbertoldi@gmail.com
