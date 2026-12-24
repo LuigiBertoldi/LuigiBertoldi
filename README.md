@@ -15,6 +15,9 @@ Cuido de infraestrutura, acessos e segurança de TI em Blumenau (SC). Hoje sou a
 ## Código aberto
 
 - **[Portfólio](https://github.com/LuigiBertoldi/luigibertoldi.github.io):** rack 3D interativo feito com Three.js
+- **[Bot de alertas](https://github.com/LuigiBertoldi/bot-de-alertas):** lê APIs e avisa no Telegram, em Python
+- **[Painel de rede](https://github.com/LuigiBertoldi/painel-de-rede):** mostra o Wi-Fi em uma TV, com rede inventada
+- **[Desligamento de usuário](https://github.com/LuigiBertoldi/desligar-usuario-entra):** tira acessos no Entra ID e confere, em PowerShell
 - **[Portal de chamados](https://github.com/LuigiBertoldi/site-tickets):** busca, filtros e testes, com dados inventados
 
 O código que faço no trabalho pertence às empresas e fica privado.
