@@ -2,7 +2,7 @@
 
 Cuido de infraestrutura, acessos e segurança de TI em Blumenau (SC). Hoje sou analista na Paytrack, uma empresa de software. Antes, respondi sozinho pela TI de uma indústria.
 
-**[Veja meu portfólio](https://luigibertoldi.github.io)**, com quatro casos reais explicados do problema ao resultado.
+**[Veja meu portfólio](https://luigibertoldi.com.br)**: um rack 3D que dá para mexer, com quatro casos reais do problema ao resultado.
 
 ## O que eu faço
 
@@ -14,7 +14,7 @@ Cuido de infraestrutura, acessos e segurança de TI em Blumenau (SC). Hoje sou a
 
 ## Código aberto
 
-- **[Portfólio](https://github.com/LuigiBertoldi/luigibertoldi.github.io):** rack 3D interativo feito com Three.js
+- **[Portfólio](https://github.com/LuigiBertoldi/luigibertoldi.github.io):** rack 3D com cabos que dá para puxar, feito com Three.js
 - **[Bot de alertas](https://github.com/LuigiBertoldi/bot-de-alertas):** lê APIs e avisa no Telegram, em Python
 - **[Painel de rede](https://github.com/LuigiBertoldi/painel-de-rede):** mostra o Wi-Fi em uma TV, com rede inventada
 - **[Desligamento de usuário](https://github.com/LuigiBertoldi/desligar-usuario-entra):** tira acessos no Entra ID e confere, em PowerShell
@@ -24,4 +24,4 @@ O código que faço no trabalho pertence às empresas e fica privado.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/luigibertoldi) · luigigbertoldi@gmail.com
+[luigibertoldi.com.br](https://luigibertoldi.com.br) · [LinkedIn](https://www.linkedin.com/in/luigibertoldi) · luigigbertoldi@gmail.com
